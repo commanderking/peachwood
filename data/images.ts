@@ -1395,7 +1395,7 @@ const images2026: YearlyData = {
       ],
     },
     {
-      src: "/2026/cape.jpg",
+      src: "/2026/cape.JPG",
       comments: [
         {
           commentator: "WOODY",
@@ -1475,25 +1475,42 @@ const images2026: YearlyData = {
         {
           commentator: "WOODY",
           avatarImage: "woody_excited.png",
-          EN: "Moving on, this was the first Halloween where Jimmy and Allison were prepared enough to get us costumes!",
+          EN: "Moving on, this was the first Halloween where Jimmy and Allison were prepared enough to get us costumes! We were cowboys, heading to a duel!",
           CH: "",
         },
         {
           commentator: "PEACH",
           avatarImage: "peach_upset.jpg",
-          EN: "Ugh, that hat was so uncomfortable. I think I looked really good in it though.",
+          EN: "Like you could beat me!",
           CH: "",
         },
         {
           commentator: "WOODY",
-          avatarImage: "woody_excited.png",
-          EN: "We both did! I'm sure glad we both kept it on for a few seconds. I was prepared to duel you over that snack.",
+          avatarImage: "woody_uncomfy.jpg",
+          EN: "I've got fifty pounds on you!",
           CH: "",
         },
         {
           commentator: "PEACH",
           avatarImage: "peach_hungry.png",
-          EN: "Like you could beat me!",
+          EN: "Yeah but I'm...",
+          CH: "",
+        },
+      ],
+    },
+    {
+      src: "/2026/peach_halloween.JPG",
+      comments: [
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_hungry.png",
+          EN: "...disarmingly cute!",
+          CH: "",
+        },
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_uncomfy.jpg",
+          EN: "....hmph!",
           CH: "",
         },
       ],
@@ -1504,7 +1521,7 @@ const images2026: YearlyData = {
         {
           commentator: "WOODY",
           avatarImage: "woody_excited.png",
-          EN: "Oh and big news, Allison had another book come out this year, a novelization of the Avatar: The Last Airbender movie! I love Appa, he's the best.",
+          EN: "Meanwhile, Allison had another book come out this year, a novelization of the Avatar: The Last Airbender movie! I love Appa, he's the best.",
           CH: "",
         },
         {
