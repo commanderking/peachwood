@@ -1327,35 +1327,253 @@ const images2025: YearlyData = {
 const images2026: YearlyData = {
   id: "2026",
   heading: "2026 Photos",
-  headlinePhoto: "/photos/2026/holiday2026.png",
+  headlinePhoto: "/photos/2026/holiday2026.jpeg",
   introComments: [
     {
       commentator: "WOODY",
       avatarImage: "woody_excited.png",
-      EN: "WOOF",
+      EN: "Happy end of 2026 everyone! I'm Woody, your host for this year's recap.",
       CH: "WOOF",
     },
     {
       commentator: "PEACH",
-      avatarImage: "peach_thinking.png",
-      EN: "MEOW",
+      avatarImage: "peach_sleepy.png",
+      EN: "Here we go again! Don't forget that we are bilingual, so click the 中文 button if you'd like.",
       CH: "MEOW",
     },
   ],
   images: [
     {
-      src: "/2025/family.JPG",
+      src: "/2026/stare.jpg",
+      comments: [
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_sad.jpg",
+          EN: "This year started off terribly! Jimmy and Allison were away for two weeks in Taiwan.",
+          CH: "",
+        },
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_alert.png",
+          EN: "Was it that bad? I barely remember.",
+          CH: "",
+        },
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_sad.jpg",
+          EN: "Yes, I missed them so much! I was staring at Uncle Jeffrey like this the whole time. I made my displeasure known by refusing to go on walks.",
+          CH: "",
+        },
+      ],
+    },
+    {
+      src: "/2026/snow.jpg",
       comments: [
         {
           commentator: "PEACH",
-          avatarImage: "peach_thinking.png",
-          EN: "Placeholder",
+          avatarImage: "peach_alert.png",
+          EN: "I refused to go on walks too! It was so snowy this year! Look, you could barely keep your eyes open.",
           CH: "",
         },
         {
           commentator: "WOODY",
           avatarImage: "woody_excited.png",
-          EN: "Placeholder",
+          EN: "Oh but the snow is so fun Peach! Next year I'll throw you in and you'll see!",
+          CH: "",
+        },
+      ],
+    },
+    {
+      src: "/2026/magic.jpg",
+      comments: [
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_hungry.png",
+          EN: "No thanks! This year Allison and Jimmy got really into Magic cards, and I much prefer playing that. Indoors.",
+          CH: "",
+        },
+      ],
+    },
+    {
+      src: "/2026/cape.JPG",
+      comments: [
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_excited.png",
+          EN: "Well we had a good time in the summer too, when the weather was nice. Allison went to Cape Cod to see what all the hype was about.",
+          CH: "",
+        },
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_thinking.png",
+          EN: "Did she figure it out? It was so hot this summer too, I'm glad I stayed inside.",
+          CH: "",
+        },
+      ],
+    },
+    {
+      src: "/2026/pt.jpg",
+      comments: [
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_hungry.png",
+          EN: "I made sure Jimmy did all his physical therapy so he could perform well in his basketball league. Did you know there was one game where he got a double double?",
+          CH: "",
+        },
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_excited.png",
+          EN: "Double what? Double chicken?",
+          CH: "",
+        },
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_thinking.png",
+          EN: "It's a fancy basketball term that means he did really well!",
+          CH: "",
+        },
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_sad.jpg",
+          EN: "So no chicken?",
+          CH: "",
+        },
+      ],
+    },
+    {
+      src: "/2026/jeffrey.jpg",
+      comments: [
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_hungry.png",
+          EN: "No chicken! Although this year Uncle Jeffrey stayed with us a lot and really liked to cook chicken soup.",
+          CH: "",
+        },
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_excited.png",
+          EN: "Oh yeah, isn't he the one that makes sure our Mandarin is understandable here?",
+          CH: "",
+        },
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_alert.png",
+          EN: "Wow, what a useful guy! Although I've also been making sure that Jimmy attends his Mandarin classes. He is taking them three times a week now!",
+          CH: "",
+        },
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_excited.png",
+          EN: "Maybe he can be our translator next year, he's improving so much! I bet he'd make us sound cooler!",
+          CH: "",
+        },
+      ],
+    },
+    {
+      src: "/2026/halloween.JPG",
+      comments: [
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_excited.png",
+          EN: "Moving on, this was the first Halloween where Jimmy and Allison were prepared enough to get us costumes! We were cowboys, heading to a duel!",
+          CH: "",
+        },
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_upset.jpg",
+          EN: "Like you could beat me!",
+          CH: "",
+        },
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_uncomfy.jpg",
+          EN: "I've got fifty pounds on you!",
+          CH: "",
+        },
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_hungry.png",
+          EN: "Yeah but I'm...",
+          CH: "",
+        },
+      ],
+    },
+    {
+      src: "/2026/peach_halloween.JPG",
+      comments: [
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_hungry.png",
+          EN: "...disarmingly cute!",
+          CH: "",
+        },
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_uncomfy.jpg",
+          EN: "....hmph!",
+          CH: "",
+        },
+      ],
+    },
+    {
+      src: "/2026/avatar.jpg",
+      comments: [
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_excited.png",
+          EN: "Meanwhile, Allison had another book come out this year, a novelization of the Avatar: The Last Airbender movie! I love Appa, he's the best.",
+          CH: "",
+        },
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_hungry.png",
+          EN: "The book is pretty good! I only fell asleep a few times.",
+          CH: "",
+        },
+      ],
+    },
+    {
+      src: "/2026/vet.JPG",
+      comments: [
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_sad.jpg",
+          EN: "Unfortunately the year ended on a bad note. I had to get surgery after I tore my other ACL.",
+          CH: "",
+        },
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_sleepy.png",
+          EN: "You've had really bad luck with your ligaments, haven't you Woody? At least the vet said the silver lining is you don't have any ACLs left to tear!",
+          CH: "",
+        },
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_uncomfy.jpg",
+          EN: "Yeah, I'll be back on my feet in a few months! Enjoy having upstairs all to yourself in the meantime!",
+          CH: "",
+        },
+      ],
+    },
+    {
+      src: "/2026/family.JPG",
+      comments: [
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_thinking.png",
+          EN: "That's the spirit! It is a good reminder as the year closes that the most important thing is our family and friendships and those who stick with us through hard times.",
+          CH: "",
+        },
+        {
+          commentator: "WOODY",
+          avatarImage: "woody_excited.png",
+          EN: "Yes! So many friends and family visited me (and saw my cone of shame) and helped Jimmy and Allison out through this. We all could not be more grateful to have you in our lives!",
+          CH: "",
+        },
+        {
+          commentator: "PEACH",
+          avatarImage: "peach_hungry.png",
+          EN: "Happy holidays everyone, and don't worry, I'll take good care of Woody!",
           CH: "",
         },
       ],
