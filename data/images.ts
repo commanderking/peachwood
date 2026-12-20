@@ -1349,7 +1349,7 @@ const images2026: YearlyData = {
           commentator: "WOODY",
           avatarImage: "woody_sad.jpg",
           EN: "This year started off terribly! Jimmy and Allison were away for two weeks in Taiwan.",
-          CH: "今年開頭真的很不順。 Jimmy 跟 Allison 去台灣待了兩個禮拜。",
+          CH: "今年才一開始就水逆，Jimmy 跟 Allison 去台灣待了兩個禮拜。",
         },
         {
           commentator: "PEACH",
