@@ -1544,7 +1544,7 @@ const images2026: YearlyData = {
           commentator: "PEACH",
           avatarImage: "peach_sleepy.png",
           EN: "You've had really bad luck with your ligaments, haven't you Woody? At least the vet said the silver lining is you don't have any ACLs left to tear!",
-          CH: "Woody，你的韌帶運氣真的很差耶！ 不過獸醫說，往好處想，你已經沒有十字韌帶可以斷了！",
+          CH: "Woody，你韌帶的運氣真的很差耶！不過獸醫說，往好處想，你已經沒有十字韌帶可以斷了！",
         },
         {
           commentator: "WOODY",
